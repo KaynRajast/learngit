@@ -15,7 +15,7 @@ int main(void)
 	Key_Init();			//按键初始化
 	
 	/*显示静态字符串*/
-	OLED_ShowString(1, 1, "Speed:");		//1行1列显示字符串Speed:
+	// OLED_ShowString(1, 1, "Speed:");		//1行1列显示字符串Speed:
 	
 	while (1)
 	{
@@ -31,6 +31,6 @@ int main(void)
 			}
 		}
 		Motor_SetSpeed(Speed);				//设置直流电机的速度为速度变量
-		OLED_ShowSignedNum(1, 7, Speed, 3);	//OLED显示速度变量
+		// OLED_ShowSignedNum(1, 7, Speed, 3);	//OLED显示速度变量
 	}
 }
